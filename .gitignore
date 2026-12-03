@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+torgo_wer/
+audio/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.log
+.ipynb_checkpoints/
+*.swp
+*.swo
+.vscode/
